@@ -36,11 +36,11 @@ const ContactSection = () => {
             <div className="space-y-4 font-sans text-sm text-muted-foreground">
               <p>
                 <span className="text-foreground font-medium">Phone:</span>{" "}
-                +961 3 123 456
+                +961 03 730 733
               </p>
               <p>
                 <span className="text-foreground font-medium">Email:</span>{" "}
-                info@komach.com
+                gihadabirached@gmail.com
               </p>
               <p>
                 <span className="text-foreground font-medium">Location:</span>{" "}

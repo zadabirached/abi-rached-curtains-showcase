@@ -13,8 +13,7 @@
 - Video files cannot be inspected here; only still images can be reviewed and chosen.
 
 ## Invented content awaiting real values (user has not confirmed any of these)
-- WhatsAppButton: `phone = "9613123456"` — the floating button sends WhatsApp messages to this made-up number; highest priority to replace
-- ContactSection: phone `+961 3 123 456`, email `info@komach.com`, hours `Mon–Sat, 9:00 AM – 6:00 PM`
+- ContactSection: hours `Mon–Sat, 9:00 AM – 6:00 PM`
 - TestimonialsSection: 3 quotes with invented names (Nadia K., Fadi M., Rima S.) and locations (Achrafieh, Jounieh, Rabieh)
 - AboutSection: stat `3,000+ Homes Completed` invented
 - index.html: canonical `https://komach.com`, og:image + twitter:image are Lovable template defaults, `twitter:site` is `@Lovable`
