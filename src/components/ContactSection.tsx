@@ -40,7 +40,7 @@ const ContactSection = () => {
               </p>
               <p>
                 <span className="text-foreground font-medium">Email:</span>{" "}
-                gihadabirached@gmail.com
+                atelier@gihadabirached.com
               </p>
               <p>
                 <span className="text-foreground font-medium">Location:</span>{" "}

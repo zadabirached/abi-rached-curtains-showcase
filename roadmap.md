@@ -8,6 +8,7 @@
 - [x] Rename business to "Komach" everywhere (no "Curtains" suffix)
 - [x] Business origin set to Wadi Chahrour, not Jounieh
 - [x] Site built: hero, about, services, why-choose-us, portfolio + lightbox, testimonials, contact, footer, WhatsApp button
+- [x] Contact details confirmed by user: phone `+961 03 730 733`, email `atelier@gihadabirached.com`
 
 ## Notes
 - Video files cannot be inspected here; only still images can be reviewed and chosen.
