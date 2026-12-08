@@ -1,34 +1,25 @@
 import { useState } from "react";
-import { X } from "lucide-react";
+import { X, ChevronLeft, ChevronRight, ArrowLeft } from "lucide-react";
 import greenCurtainVideo from "@/assets/komach_green_curtain.mp4.asset.json";
 import greenCurtainPoster from "@/assets/komach_green_curtain_poster.jpg.asset.json";
-import pleatedRoman from "@/assets/komach_pleated_roman.jpg.asset.json";
-import sheerWave from "@/assets/komach_sheer_wave.jpg.asset.json";
-import coastalRoller from "@/assets/komach_coastal_roller.jpg.asset.json";
-import panelTrack from "@/assets/komach_panel_track.jpg.asset.json";
-import zebraBlinds from "@/assets/komach_zebra_blinds.jpg.asset.json";
-import embroideredPelmet from "@/assets/komach_embroidered_pelmet.jpg.asset.json";
-import archedValance from "@/assets/komach_arched_valance.jpg.asset.json";
-import classicSwags from "@/assets/komach_classic_swags.jpg.asset.json";
-import portiereDrapes from "@/assets/komach_portiere_drapes.jpg.asset.json";
-
-const projects = [
-  { src: pleatedRoman.url, alt: "Floor-to-ceiling tailored pinch-pleat drapes paired with a matching Roman blind", label: "Pleated Drapes & Roman Blind" },
-  { src: sheerWave.url, alt: "Floor-to-ceiling sheer wave curtains with concealed warm cove lighting", label: "Sheer Wave Curtains" },
-  { src: coastalRoller.url, alt: "Architectural motorized blackout roller shade framing a coastal sea view", label: "Motorized Blackout Shade" },
-  { src: panelTrack.url, alt: "Sliding sheer panel track curtains paired with woven Roman blinds", label: "Panel Track & Woven Blinds" },
-  { src: zebraBlinds.url, alt: "Warm-toned day and night zebra blinds fitted across a corner window", label: "Day & Night Zebra Blinds" },
-  { src: embroideredPelmet.url, alt: "Custom velvet-trimmed embroidered pelmet over draped silk curtains", label: "Embroidered Pelmet & Silk Drapes" },
-  { src: archedValance.url, alt: "Hand-tailored damask valance with tassel trim fitted to a carved stone arch", label: "Arched Stone Window Drapery" },
-  { src: classicSwags.url, alt: "Full-wall classic swags, jabots, and fringed brocade salon drapery", label: "Classic Swag & Tailored Pleats" },
-  { src: portiereDrapes.url, alt: "Classical doorway portière drapes with bullion fringe under a gilded cornice", label: "Carved Cornice & Portière" },
-];
+import { collections } from "./portfolioCollections";
 
 type LightboxItem = { type: "photo"; index: number } | { type: "video" } | null;
 
+const Mark = ({ big }: { big?: boolean }) => (
+  <span aria-hidden="true" className={`pointer-events-none select-none absolute font-serif tracking-[0.15em] text-white/70 [text-shadow:0_1px_3px_rgba(0,0,0,0.45)] ${big ? "bottom-4 right-5 text-2xl md:text-3xl" : "bottom-3 right-3 text-lg md:text-xl"}`}>Komach</span>
+);
+
 const PortfolioSection = () => {
   const [lightbox, setLightbox] = useState<LightboxItem>(null);
-  const activePhoto = lightbox?.type === "photo" ? projects[lightbox.index] : undefined;
+  const [openId, setOpenId] = useState<string | null>(null);
+  const open = collections.find((c) => c.id === openId);
+  const activePhoto = lightbox?.type === "photo" && open ? open.photos[lightbox.index] : undefined;
+  const step = (d: number) => {
+    if (lightbox?.type !== "photo" || !open) return;
+    const n = open.photos.length;
+    setLightbox({ type: "photo", index: (lightbox.index + d + n) % n });
+  };
 
   return (
     <section id="portfolio" className="py-20 md:py-28 bg-background">
@@ -78,29 +69,40 @@ const PortfolioSection = () => {
           </div>
         </div>
 
-        <div className="grid grid-cols-2 lg:grid-cols-3 gap-4 md:gap-6 max-w-5xl mx-auto">
-          {projects.map((p, i) => (
-            <button
-              key={i}
-              type="button"
-              onClick={() => setLightbox({ type: "photo", index: i })}
-              className="group relative aspect-[4/5] overflow-hidden cursor-pointer"
-            >
-              <img
-                src={p.src}
-                alt={p.alt}
-                loading="lazy"
-                className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
-              />
-              <span aria-hidden="true" className="pointer-events-none select-none absolute bottom-3 right-3 font-serif text-lg md:text-xl tracking-[0.15em] text-white/70 [text-shadow:0_1px_3px_rgba(0,0,0,0.45)]">Komach</span>
-              <div className="absolute inset-0 bg-foreground/0 group-hover:bg-foreground/30 transition-colors duration-300 flex items-end p-4">
-                <span className="font-sans text-xs uppercase tracking-wider text-primary-foreground opacity-0 group-hover:opacity-100 transition-opacity duration-300">
-                  {p.label}
-                </span>
-              </div>
-            </button>
-          ))}
-        </div>
+        {open ? (
+          <div className="max-w-5xl mx-auto">
+            <div className="flex items-end justify-between mb-8 gap-4">
+              <button type="button" onClick={() => setOpenId(null)} className="flex items-center gap-2 font-sans text-xs uppercase tracking-[0.2em] text-muted-foreground hover:text-foreground transition-colors">
+                <ArrowLeft size={14} /> All collections
+              </button>
+              <p className="font-sans text-xs uppercase tracking-[0.2em] text-muted-foreground">{open.photos.length} photos</p>
+            </div>
+            <h3 className="font-serif text-2xl md:text-3xl text-foreground mb-8">{open.title}</h3>
+            <div className="grid grid-cols-2 lg:grid-cols-3 gap-4 md:gap-6">
+              {open.photos.map((src, i) => (
+                <button key={src} type="button" onClick={() => setLightbox({ type: "photo", index: i })} className="group relative aspect-[4/5] overflow-hidden cursor-pointer bg-secondary">
+                  <img src={src} alt={`${open.title} by Komach, photo ${i + 1}`} loading="lazy" className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" />
+                  <Mark />
+                </button>
+              ))}
+            </div>
+          </div>
+        ) : (
+          <div className="grid grid-cols-2 lg:grid-cols-3 gap-4 md:gap-6 max-w-5xl mx-auto">
+            {collections.map((c) => (
+              <button key={c.id} type="button" onClick={() => { setOpenId(c.id); document.getElementById("portfolio")?.scrollIntoView({ behavior: "smooth" }); }} className="group text-left cursor-pointer">
+                <div className="relative aspect-[4/5] overflow-hidden bg-secondary">
+                  <img src={c.cover} alt={c.title} loading="lazy" className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" />
+                  <Mark />
+                </div>
+                <div className="mt-3 flex items-baseline justify-between gap-2">
+                  <span className="font-serif text-lg md:text-xl text-foreground">{c.title}</span>
+                  <span className="font-sans text-xs text-muted-foreground">{c.photos.length}</span>
+                </div>
+              </button>
+            ))}
+          </div>
+        )}
       </div>
 
       {lightbox !== null && (
@@ -132,19 +134,17 @@ const PortfolioSection = () => {
                   Double-Height Sheer Drapery
                 </p>
               </>
-            ) : activePhoto ? (
+            ) : activePhoto && open ? (
               <>
                 <div className="relative">
-                  <img
-                    src={activePhoto.src}
-                    alt={activePhoto.alt}
-                    className="max-w-full max-h-[80vh] object-contain"
-                  />
-                  <span aria-hidden="true" className="pointer-events-none select-none absolute bottom-4 right-5 font-serif text-2xl md:text-3xl tracking-[0.15em] text-white/70 [text-shadow:0_1px_3px_rgba(0,0,0,0.45)]">Komach</span>
+                  <img src={activePhoto} alt={`${open.title} by Komach`} className="max-w-full max-h-[80vh] object-contain" />
+                  <Mark big />
                 </div>
-                <p className="font-sans text-xs uppercase tracking-[0.2em] text-primary-foreground/80">
-                  {activePhoto.label}
-                </p>
+                <div className="flex items-center gap-6 text-primary-foreground/80">
+                  <button type="button" onClick={() => step(-1)} aria-label="Previous photo" className="hover:text-primary-foreground"><ChevronLeft size={26} /></button>
+                  <p className="font-sans text-xs uppercase tracking-[0.2em]">{open.title} · {(lightbox.type === "photo" ? lightbox.index : 0) + 1} / {open.photos.length}</p>
+                  <button type="button" onClick={() => step(1)} aria-label="Next photo" className="hover:text-primary-foreground"><ChevronRight size={26} /></button>
+                </div>
               </>
             ) : null}
           </div>

@@ -5,6 +5,7 @@
 - [ ] Connect project to GitHub as repo `dad-project` — user must do this in Project Settings → GitHub
 
 ## Done
+- [x] Portfolio turned into 12 clickable collections from the Drive "lovable" folder (107 chosen photos; old 9 photos folded into "More Projects")
 - [x] Pulled 179 photos from user's Google Drive folder, reviewed all, and replaced hero + 9 portfolio photos (covering 9 distinct curtain/shading styles) via Lovable CDN assets
 - [x] Rename business to "Komach" everywhere (no "Curtains" suffix)
 - [x] Business origin set to Wadi Chahrour, not Jounieh
