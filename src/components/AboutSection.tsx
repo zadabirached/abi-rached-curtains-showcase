@@ -11,7 +11,7 @@ const AboutSection = () => {
           </h2>
           <div className="w-12 h-px bg-accent mx-auto mb-8" />
           <p className="font-sans text-base md:text-lg text-muted-foreground leading-relaxed mb-6">
-            Komach started in the early 1990s as a small workshop in Wadi Chahrour. What began as one man's dedication to fabric and finish has grown into a trusted name across the country. For over 30 years, we've worked with homeowners, architects, and interior designers — always hands-on, always attentive.
+            Komach started in the early 1990s as a small workshop in Wadi Chahrour, founded by our father alongside his own father and mother. They were there from the first day and helped him run it, and his mother sat at the sewing machine herself, stitching many of the early curtains by hand. What began as a family effort around fabric and finish has grown into a trusted name across the country. For over 30 years, we've worked with homeowners, architects, and interior designers — always hands-on, always attentive.
           </p>
           <p className="font-sans text-base md:text-lg text-muted-foreground leading-relaxed mb-6">
             We still do things the way they should be done: we visit your home, take exact measurements, discuss your preferences in person, and make sure every panel hangs exactly right. Our workshop handles everything — cutting, sewing, finishing, and installation.
@@ -24,7 +24,7 @@ const AboutSection = () => {
         <div className="grid grid-cols-2 md:grid-cols-4 gap-8 mt-16 max-w-2xl mx-auto text-center">
           {[
             { number: "30+", label: "Years of Experience" },
-            { number: "3,000+", label: "Homes Completed" },
+            { number: "15,000+", label: "Homes Completed" },
             { number: "100%", label: "Custom Work" },
             { number: "1", label: "Family, One Standard" },
           ].map((stat) => (

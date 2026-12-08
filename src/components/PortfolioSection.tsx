@@ -92,6 +92,7 @@ const PortfolioSection = () => {
                 loading="lazy"
                 className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
               />
+              <span aria-hidden="true" className="pointer-events-none select-none absolute bottom-3 right-3 font-serif text-lg md:text-xl tracking-[0.15em] text-white/70 [text-shadow:0_1px_3px_rgba(0,0,0,0.45)]">Komach</span>
               <div className="absolute inset-0 bg-foreground/0 group-hover:bg-foreground/30 transition-colors duration-300 flex items-end p-4">
                 <span className="font-sans text-xs uppercase tracking-wider text-primary-foreground opacity-0 group-hover:opacity-100 transition-opacity duration-300">
                   {p.label}
@@ -133,11 +134,14 @@ const PortfolioSection = () => {
               </>
             ) : activePhoto ? (
               <>
-                <img
-                  src={activePhoto.src}
-                  alt={activePhoto.alt}
-                  className="max-w-full max-h-[80vh] object-contain"
-                />
+                <div className="relative">
+                  <img
+                    src={activePhoto.src}
+                    alt={activePhoto.alt}
+                    className="max-w-full max-h-[80vh] object-contain"
+                  />
+                  <span aria-hidden="true" className="pointer-events-none select-none absolute bottom-4 right-5 font-serif text-2xl md:text-3xl tracking-[0.15em] text-white/70 [text-shadow:0_1px_3px_rgba(0,0,0,0.45)]">Komach</span>
+                </div>
                 <p className="font-sans text-xs uppercase tracking-[0.2em] text-primary-foreground/80">
                   {activePhoto.label}
                 </p>

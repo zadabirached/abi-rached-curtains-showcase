@@ -11,10 +11,6 @@ const reasons = [
     title: "In-House Workshop",
     desc: "Everything is made in our own workshop — no outsourcing, no middlemen. We control the quality from start to finish.",
   },
-  {
-    title: "Honest Pricing",
-    desc: "We quote based on what you actually need. No hidden costs, no upselling. The price we give is the price you pay.",
-  },
 ];
 
 const WhyChooseUs = () => {

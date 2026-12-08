@@ -1,5 +1,6 @@
 import { useState } from "react";
 import { Menu, X } from "lucide-react";
+import logo from "@/assets/komach_logo.png.asset.json";
 
 const navLinks = [
   { label: "Home", href: "#home" },
@@ -16,8 +17,8 @@ const Header = () => {
   return (
     <header className="fixed top-0 left-0 right-0 z-50 bg-background/95 backdrop-blur-sm border-b border-border">
       <div className="container mx-auto flex items-center justify-between py-4 px-6 lg:px-8">
-        <a href="#home" className="font-serif text-xl md:text-2xl tracking-wide text-foreground">
-          Komach
+        <a href="#home" aria-label="Komach home">
+          <img src={logo.url} alt="Komach" width={1084} height={277} className="h-7 md:h-8 w-auto" />
         </a>
 
         <nav className="hidden md:flex items-center gap-8">

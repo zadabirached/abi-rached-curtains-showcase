@@ -1,6 +1,7 @@
 # Roadmap — Komach
 
 ## Open
+- [x] Komach logo in header, footer and browser tab icon
 - [ ] Connect project to GitHub as repo `dad-project` — user must do this in Project Settings → GitHub
 
 ## Done
@@ -16,7 +17,7 @@
 ## Invented content awaiting real values (user has not confirmed any of these)
 - ContactSection: hours `Mon–Sat, 9:00 AM – 6:00 PM`
 - TestimonialsSection: 3 quotes with invented names (Nadia K., Fadi M., Rima S.) and locations (Achrafieh, Jounieh, Rabieh)
-- AboutSection: stat `3,000+ Homes Completed` invented
+- AboutSection: stat `15,000+ Homes Completed` confirmed by owner
 - index.html: canonical `https://komach.com`, og:image + twitter:image are Lovable template defaults, `twitter:site` is `@Lovable`
 
 ## Checked and correct

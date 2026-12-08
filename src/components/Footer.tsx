@@ -1,12 +1,12 @@
+import logo from "@/assets/komach_logo.png.asset.json";
+
 const Footer = () => {
   return (
     <footer className="py-12 bg-foreground">
       <div className="container mx-auto px-6 lg:px-8">
         <div className="flex flex-col md:flex-row items-center justify-between gap-6">
           <div>
-            <p className="font-serif text-lg text-primary-foreground">
-              Komach
-            </p>
+            <img src={logo.url} alt="Komach" width={1084} height={277} className="h-7 w-auto invert" />
             <p className="font-sans text-xs text-primary-foreground/50 mt-1">
               Custom curtains since 1994 · Wadi Chahrour, Lebanon
             </p>
