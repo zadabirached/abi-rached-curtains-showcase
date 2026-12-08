@@ -7,32 +7,18 @@ const AboutSection = () => {
             Our Story
           </p>
           <h2 className="font-serif text-3xl md:text-4xl text-foreground mb-8">
-            A family business, built on trust
+            How it started
           </h2>
           <div className="w-12 h-px bg-accent mx-auto mb-8" />
           <p className="font-sans text-base md:text-lg text-muted-foreground leading-relaxed mb-6">
-            Komach began in 1994 as a small workshop in Wadi Chahrour, founded by Gihad Abi Rached on his own. His father and mother helped him through the first years, before the business took off. His mother sat at the sewing machine herself and stitched many of the early curtains by hand. Since then it has grown into a trusted name across the country. For over thirty years, the workshop has worked with homeowners, architects, and interior designers, always hands-on and always attentive.
+            Gihad Abi Rached started Komach in 1994 in a small workshop in Wadi Chahrour. He built it on his own. His father and mother helped him through those first years, before the business began to grow, and his mother sat at the sewing machine herself on many of the early curtains.
           </p>
           <p className="font-sans text-base md:text-lg text-muted-foreground leading-relaxed mb-6">
-            The work is still done the way it should be: a visit to the home, exact measurements, preferences discussed in person, and every panel checked until it hangs exactly right. Cutting, sewing, finishing, and installation all happen in the same workshop.
+            The work is still done the way it always was: a visit to the home, measurements taken in person, and every panel checked until it hangs right. Cutting, sewing, finishing, and installation all happen in the same workshop.
           </p>
           <p className="font-sans text-base md:text-lg text-muted-foreground leading-relaxed">
-            Over fifteen thousand homes across Lebanon and abroad carry the workshop's work. Each one is different, and that is the point. No one-size-fits-all, one client at a time.
+            In thirty years the workshop has furnished around fifteen thousand homes, in Lebanon and abroad. Each one was measured, cut, and sewn for the room it was going into.
           </p>
-        </div>
-
-        <div className="grid grid-cols-2 md:grid-cols-4 gap-8 mt-16 max-w-2xl mx-auto text-center">
-          {[
-            { number: "30+", label: "Years of Experience" },
-            { number: "15,000+", label: "Homes Completed" },
-            { number: "100%", label: "Custom Work" },
-            { number: "1", label: "Family, One Standard" },
-          ].map((stat) => (
-            <div key={stat.label}>
-              <p className="font-serif text-2xl md:text-3xl text-foreground">{stat.number}</p>
-              <p className="font-sans text-xs uppercase tracking-wider text-muted-foreground mt-1">{stat.label}</p>
-            </div>
-          ))}
         </div>
       </div>
     </section>
