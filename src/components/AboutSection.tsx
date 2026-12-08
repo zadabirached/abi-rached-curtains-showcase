@@ -11,13 +11,13 @@ const AboutSection = () => {
           </h2>
           <div className="w-12 h-px bg-accent mx-auto mb-8" />
           <p className="font-sans text-base md:text-lg text-muted-foreground leading-relaxed mb-6">
-            Gihad Abi Rached started Komach in 1994 in a small workshop in Wadi Chahrour. He built it on his own. His father and mother helped him through those first years, before the business began to grow, and his mother sat at the sewing machine herself on many of the early curtains.
+            Komach’s story began in 1994, in a small workshop in Wadi Chahrour. Gihad Abi Rached had started a curtain business, and in those early days, his father and mother were there to help him find his feet. His mother helped with the sewing, her work becoming part of the curtains that first left the workshop.
           </p>
           <p className="font-sans text-base md:text-lg text-muted-foreground leading-relaxed mb-6">
-            The work is still done the way it always was: a visit to the home, measurements taken in person, and every panel checked until it hangs right. Cutting, sewing, finishing, and installation all happen in the same workshop.
+            This was before the business began to grow, when Komach was still taking shape. Alongside the work of getting started was the quiet help of his parents. Their part in those first years remains part of the story, even as the small workshop grew into the business it is today.
           </p>
           <p className="font-sans text-base md:text-lg text-muted-foreground leading-relaxed">
-            In thirty years the workshop has furnished around fifteen thousand homes, in Lebanon and abroad. Each one was measured, cut, and sewn for the room it was going into.
+            Since then, Komach has made curtains for more than fifteen thousand homes in Lebanon and abroad. But its beginnings are still in that workshop in Wadi Chahrour, with Gihad getting started and his parents beside him.
           </p>
         </div>
       </div>
