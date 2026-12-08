@@ -9,7 +9,7 @@ const reasons = [
   },
   {
     title: "In-House Workshop",
-    desc: "Everything is made in our own workshop — no outsourcing, no middlemen. We control the quality from start to finish.",
+    desc: "Everything is made in our own workshop. No outsourcing, no middlemen. We control the quality from start to finish.",
   },
 ];
 

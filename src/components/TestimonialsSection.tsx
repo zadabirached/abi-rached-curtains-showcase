@@ -10,7 +10,7 @@ const testimonials = [
     location: "Jounieh",
   },
   {
-    quote: "We needed motorized curtains for a large living room with floor-to-ceiling windows. They handled the installation cleanly — no mess, no delays. The remote system works flawlessly and the fabric choices were excellent.",
+    quote: "We needed motorized curtains for a large living room with floor-to-ceiling windows. They handled the installation cleanly. No mess, no delays. The remote system works flawlessly and the fabric choices were excellent.",
     name: "Rima S.",
     location: "Rabieh",
   },

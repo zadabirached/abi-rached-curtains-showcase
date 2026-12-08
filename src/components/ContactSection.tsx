@@ -31,7 +31,7 @@ const ContactSection = () => {
               Request a free consultation
             </h2>
             <p className="font-sans text-base text-muted-foreground leading-relaxed mb-8">
-              Tell us about your project — the rooms, the style you're after, and any preferences you have. We'll arrange a home visit at a time that suits you.
+              Tell us about your project: the rooms, the style you're after, and any preferences you have. We'll arrange a home visit at a time that suits you.
             </p>
             <div className="space-y-4 font-sans text-sm text-muted-foreground">
               <p>

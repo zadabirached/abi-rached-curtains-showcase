@@ -29,7 +29,7 @@ const services = [
   {
     icon: Wrench,
     title: "Installation",
-    desc: "Our team handles full installation — tracks, brackets, and hanging — leaving your space clean and your curtains perfect.",
+    desc: "Our team handles full installation, from tracks and brackets to hanging, and leaves your space clean and your curtains perfect.",
   },
 ];
 

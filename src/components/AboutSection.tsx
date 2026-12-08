@@ -11,13 +11,13 @@ const AboutSection = () => {
           </h2>
           <div className="w-12 h-px bg-accent mx-auto mb-8" />
           <p className="font-sans text-base md:text-lg text-muted-foreground leading-relaxed mb-6">
-            Komach began in 1994 as a small workshop in Wadi Chahrour, founded by Gihad Abi Rached alongside his father and mother, who were there from the first day and helped run it — his mother sat at the sewing machine herself, stitching many of the early curtains by hand. What began as a family effort around fabric and finish has grown into a trusted name across the country. For over thirty years, the workshop has worked with homeowners, architects, and interior designers, always hands-on and always attentive.
+            Komach began in 1994 as a small workshop in Wadi Chahrour, founded by Gihad Abi Rached on his own. His father and mother helped him through the first years, before the business took off. His mother sat at the sewing machine herself and stitched many of the early curtains by hand. Since then it has grown into a trusted name across the country. For over thirty years, the workshop has worked with homeowners, architects, and interior designers, always hands-on and always attentive.
           </p>
           <p className="font-sans text-base md:text-lg text-muted-foreground leading-relaxed mb-6">
             The work is still done the way it should be: a visit to the home, exact measurements, preferences discussed in person, and every panel checked until it hangs exactly right. Cutting, sewing, finishing, and installation all happen in the same workshop.
           </p>
           <p className="font-sans text-base md:text-lg text-muted-foreground leading-relaxed">
-            Over fifteen thousand homes across Lebanon and abroad carry the workshop's work. Each one is different, and that is the point — no one-size-fits-all, one client at a time.
+            Over fifteen thousand homes across Lebanon and abroad carry the workshop's work. Each one is different, and that is the point. No one-size-fits-all, one client at a time.
           </p>
         </div>
 
