@@ -48,7 +48,7 @@ const ContactSection = () => {
               </p>
               <p>
                 <span className="text-foreground font-medium">Hours:</span>{" "}
-                Mon–Sat, 9:00 AM – 6:00 PM
+                Mon to Sat, 9:00 AM to 6:00 PM
               </p>
             </div>
           </div>
