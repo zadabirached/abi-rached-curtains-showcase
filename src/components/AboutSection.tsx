@@ -11,7 +11,7 @@ const AboutSection = () => {
           </h2>
           <div className="w-12 h-px bg-accent mx-auto mb-8" />
           <p className="font-sans text-base md:text-lg text-muted-foreground leading-relaxed mb-6">
-            Komach’s story began in 1994, in a small workshop in Wadi Chahrour. Gihad Abi Rached had started a curtain business, and in those early days, his father and mother were there to help him find his feet. His mother helped with the sewing, her work becoming part of the curtains that first left the workshop.
+            Komach’s story began in 1994, when Gihad Abi Rached opened a small workshop in Wadi Chahrour. In those early days, his father and mother were there to help him find his feet. His mother helped with the sewing, her work becoming part of the curtains that first left the workshop.
           </p>
           <p className="font-sans text-base md:text-lg text-muted-foreground leading-relaxed mb-6">
             This was before the business began to grow, when Komach was still taking shape. Alongside the work of getting started was the quiet help of his parents. Their part in those first years remains part of the story, even as the small workshop grew into the business it is today.
