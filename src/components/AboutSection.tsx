@@ -11,13 +11,13 @@ const AboutSection = () => {
           </h2>
           <div className="w-12 h-px bg-accent mx-auto mb-8" />
           <p className="font-sans text-base md:text-lg text-muted-foreground leading-relaxed mb-6">
-            Komach started in the early 1990s as a small workshop in Wadi Chahrour, founded by our father alongside his own father and mother. They were there from the first day and helped him run it, and his mother sat at the sewing machine herself, stitching many of the early curtains by hand. What began as a family effort around fabric and finish has grown into a trusted name across the country. For over 30 years, we've worked with homeowners, architects, and interior designers — always hands-on, always attentive.
+            Komach began in 1994 as a small workshop in Wadi Chahrour. The founder started it alongside his father and mother, who were there from the first day and helped run it — his mother sat at the sewing machine herself, stitching many of the early curtains by hand. What began as a family effort around fabric and finish has grown into a trusted name across the country. For over thirty years, the workshop has worked with homeowners, architects, and interior designers, always hands-on and always attentive.
           </p>
           <p className="font-sans text-base md:text-lg text-muted-foreground leading-relaxed mb-6">
-            We still do things the way they should be done: we visit your home, take exact measurements, discuss your preferences in person, and make sure every panel hangs exactly right. Our workshop handles everything — cutting, sewing, finishing, and installation.
+            The work is still done the way it should be: a visit to the home, exact measurements, preferences discussed in person, and every panel checked until it hangs exactly right. Cutting, sewing, finishing, and installation all happen in the same workshop.
           </p>
           <p className="font-sans text-base md:text-lg text-muted-foreground leading-relaxed">
-            Thousands of homes across Lebanon and abroad carry our work. Each one is different, and that's the point. We don't do one-size-fits-all. We do one-client-at-a-time.
+            Over fifteen thousand homes across Lebanon and abroad carry the workshop's work. Each one is different, and that is the point — no one-size-fits-all, one client at a time.
           </p>
         </div>
 
